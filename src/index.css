@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: rgb(164, 143, 255);
+  --color-primary-dark: rgb(48, 48, 96);
+
+  --color-background: rgb(15, 15, 26);
+  --color-background-card: rgb(26, 26, 46);
+
+  --color-success: rgb(77, 182, 172);
+  --color-destructive: rgb(255, 84, 112);
+
+  --font-sans: Inter, sans-serif;
+  --font-mono: JetBrains Mono, monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-background text-white font-sans;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-background-card rounded-full;
+}
